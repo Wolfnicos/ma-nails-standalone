@@ -6,7 +6,7 @@ window.SALON_DATA = {
       { id: "pose-lxl", key: "s_pose_lxl", sizeKey: "s_pose_lxl_size", price: 55, duration: 105 },
       { id: "remplissage", key: "s_remplissage", descKey: "s_remplissage_d", price: 35, duration: 75 },
       { id: "semi", key: "s_semi", descKey: "s_semi_d", price: 30, duration: 60 },
-      { id: "rubber", key: "s_rubber", descKey: "s_rubber_d", price: 35, duration: 70 },
+      { id: "rubber", key: "s_rubber", descKey: "s_rubber_d", price: 45, duration: 70 },
       { id: "pose-naturel", key: "s_pose_naturel", descKey: "s_pose_naturel_d", price: 35, duration: 70 },
       { id: "manucure", key: "s_manucure", descKey: "s_manucure_d", price: 20, duration: 30 },
       { id: "depose", key: "s_depose", descKey: "s_depose_d", price: 5, duration: 20 },
@@ -18,7 +18,6 @@ window.SALON_DATA = {
     ],
     feet: [
       { id: "pied-semi", key: "s_pied_semi", price: 30, duration: 45 },
-      { id: "pied-rubber", key: "s_pied_rubber", price: 35, duration: 60 },
     ],
   },
 

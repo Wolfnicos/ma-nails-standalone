@@ -49,7 +49,6 @@ window.I18N = {
     s_french: "Modèle french",
     s_babyboomer: "Modèle babyboomer",
     s_pied_semi: "Semi-permanent pieds",
-    s_pied_rubber: "Pédicure rubber base",
 
     // Gallery
     gallery_eyebrow: "Inspirations",
@@ -231,7 +230,6 @@ window.I18N = {
     s_french: "Model french",
     s_babyboomer: "Model babyboomer",
     s_pied_semi: "Semipermanent picioare",
-    s_pied_rubber: "Pedichiură rubber base",
 
     gallery_eyebrow: "Inspirații",
     gallery_title: "Galerie de stiluri",
@@ -400,7 +398,6 @@ window.I18N = {
     s_french: "French style",
     s_babyboomer: "Babyboomer style",
     s_pied_semi: "Semi-permanent feet",
-    s_pied_rubber: "Pedicure rubber base",
 
     gallery_eyebrow: "Inspirations",
     gallery_title: "Style gallery",

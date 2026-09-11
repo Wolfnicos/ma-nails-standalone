@@ -45,7 +45,7 @@ Three categories: Hands, Nail art, Feet. Each row clickable → preselects servi
 | Pose complète gel/chablon | L/XL | 55€ | 105 min |
 | Remplissage | — | 35€ | 75 min |
 | Semi-permanente | — | 30€ | 60 min |
-| Rubber base | — | 35€ | 70 min |
+| Rubber base | — | 45€ | 70 min |
 | Pose gel ongle naturel | — | 35€ | 70 min |
 | Manucure simple | — | 20€ | 30 min |
 | Toutes les déposes | — | 5€ | 20 min |
@@ -53,7 +53,6 @@ Three categories: Hands, Nail art, Feet. Each row clickable → preselects servi
 | Modèle french | — | 5€ | 15 min |
 | Modèle babyboomer | — | 5€ | 15 min |
 | Semi-permanent pieds | — | 30€ | 45 min |
-| Pédicure rubber base | — | 35€ | 60 min |
 
 Source of truth: `data.js` → `SALON_DATA.services`.
 
